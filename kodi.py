@@ -4,5 +4,5 @@ class vehicles:
         self.color=color
     def show(self):
         print(self.name,self.color)
-obj=vehicles("mahindra","red")
+obj=vehicles("john dheer","green")
 obj.show()
